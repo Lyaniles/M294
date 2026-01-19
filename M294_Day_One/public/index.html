@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Titel</title>
+    <link href="../assets/style.css" rel="stylesheet" type="text/css">
+    <script async src="../src/main.js"></script> 
+  </head>
+  <body>
+    <h1>Willkommen zu M294 Day One Notenrechner</h1>
+    <div class ="grid-container">
+      <label for="maxpoints">Enter the max possible Points:</label>
+        <input type="number" id="maxpoints" name="number" min="1" max="100" oninput="calculate()">
+        <label for="ownpoints">Enter your amount of Points:</label>
+        <input type="number" id="ownpoints" name="number" min="1" max="100" oninput="calculate()">
+        <label> Note nach Schweizer Usanz</label>
+            <div id="result-container">
+            <span id="result">-</span>
+            </div>
+    </div>
+  </body>
+</html>
